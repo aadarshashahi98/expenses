@@ -54,8 +54,6 @@ function Dashboard({categories, expenses}) {
         localStorage.setItem("expenses", JSON.stringify(filterList))
     }
 
-
-
     return (
         <>
             <div className="">
